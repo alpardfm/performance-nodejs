@@ -1,0 +1,21 @@
+{
+  "name": "performance-nodejs",
+  "version": "1.0.0",
+  "description": "Practical performance optimization patterns in Node.js with benchmarks",
+  "type": "module",
+  "scripts": {
+    "bench": "node --expose-gc benchmarks/run_all.js",
+    "bench:allocation": "node --expose-gc benchmarks/01_allocation.js",
+    "bench:string": "node benchmarks/02_string_building.js",
+    "bench:array": "node benchmarks/03_array_preallocate.js",
+    "bench:object": "node benchmarks/04_object_shape.js",
+    "bench:concurrency": "node benchmarks/05_concurrency.js",
+    "bench:io": "node benchmarks/06_io_batching.js",
+    "bench:map": "node benchmarks/07_map_vs_object.js",
+    "bench:json": "node benchmarks/08_json_processing.js",
+    "bench:loop": "node benchmarks/09_loop_optimization.js",
+    "bench:algorithm": "node benchmarks/10_algorithm.js"
+  },
+  "author": "alpardfm",
+  "license": "MIT"
+}
